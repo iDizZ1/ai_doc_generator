@@ -1,0 +1,139 @@
+/* src/components/DocumentationView.css */
+.documentation-view {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--color-surface);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+}
+
+.doc-header {
+  margin-bottom: 30px;
+}
+
+.doc-header h1 {
+  margin: 0 0 15px 0;
+  font-size: 28px;
+  color: var(--color-text);
+}
+
+.doc-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.doc-tabs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: all 200ms;
+  font-weight: 500;
+}
+
+.tab-btn:hover {
+  color: var(--color-text);
+}
+
+.tab-btn.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.doc-content {
+  min-height: 200px;
+}
+
+.summary {
+  background: var(--color-bg-1);
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid var(--color-primary);
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.markdown-content {
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+.markdown-content h2 {
+  margin-top: 25px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 8px;
+}
+
+.markdown-content h3 {
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+
+.markdown-content code {
+  background: var(--color-secondary);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.markdown-content pre {
+  background: var(--color-secondary);
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  border-left: 3px solid var(--color-primary);
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  margin: 10px 0;
+  padding-left: 25px;
+}
+
+.markdown-content li {
+  margin: 5px 0;
+}
+
+.doc-loading,
+.doc-error,
+.doc-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  margin: 20px auto;
+  border: 4px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
